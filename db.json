@@ -1,0 +1,196 @@
+{
+  "inventory": {
+    "parts": [
+      {
+        "id": 1,
+        "name": "Steel Bolt (M8)",
+        "stockLevel": 50,
+        "minThreshold": 20,
+        "status": "In-Stock"
+      },
+      {
+        "id": 2,
+        "name": "Aluminum Plate (4x4)",
+        "stockLevel": 15,
+        "minThreshold": 15,
+        "status": "In-Stock"
+      },
+      {
+        "id": 3,
+        "name": "Copper Wiring (100m)",
+        "stockLevel": 120,
+        "minThreshold": 50,
+        "status": "In-Stock"
+      },
+      {
+        "id": 4,
+        "name": "Hydraulic Seal",
+        "stockLevel": 10,
+        "minThreshold": 5,
+        "status": "In-Stock"
+      }
+    ],
+    "transactions": [
+      {
+        "id": "8pticb",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:12 PM"
+      },
+      {
+        "id": "rczv4b",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:11 PM"
+      },
+      {
+        "id": "6jxqcb",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:11 PM"
+      },
+      {
+        "id": "o0358q",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:11 PM"
+      },
+      {
+        "id": "nxjmq",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:11 PM"
+      },
+      {
+        "id": "etgmc",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:10 PM"
+      },
+      {
+        "id": "w5nc7h",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:10 PM"
+      },
+      {
+        "id": "pgpf7q",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:10 PM"
+      },
+      {
+        "id": "6wjalb",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:10 PM"
+      },
+      {
+        "id": "cb06lqg",
+        "partId": 4,
+        "partName": "Hydraulic Seal",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:10 PM"
+      },
+      {
+        "id": "6fn3am",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:02 PM"
+      },
+      {
+        "id": "0rc08h",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:02 PM"
+      },
+      {
+        "id": "hop6me",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:02 PM"
+      },
+      {
+        "id": "36cn2q",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:01 PM"
+      },
+      {
+        "id": "t1w7u",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:01 PM"
+      },
+      {
+        "id": "tl7j49",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:01 PM"
+      },
+      {
+        "id": "dvwqgd",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:01 PM"
+      },
+      {
+        "id": "nlr0yk",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:00 PM"
+      },
+      {
+        "id": "qi5t4n",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:00 PM"
+      },
+      {
+        "id": "jmscd5",
+        "partId": 2,
+        "partName": "Aluminum Plate (4x4)",
+        "type": "RESTOCK",
+        "amount": 1,
+        "timestamp": "5:22:00 PM"
+      }
+    ]
+  }
+}
