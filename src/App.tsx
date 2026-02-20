@@ -95,7 +95,7 @@ function App() {
         <h2 style={{ fontSize: '1.2rem', color: '#94a3b8', borderBottom: '1px solid #1e293b', paddingBottom: '0.5rem' }}>
           📋 Recent Material Movements (Cloud Sync Enabled)
         </h2>
-        <div style={{ background: '#0f172a', borderRadius: '12px', border: '1px solid #1e293b', overflow: 'hidden' }}>
+        <div className="table-container" style={{ background: '#0f172a', borderRadius: '12px', border: '1px solid #1e293b', overflow: 'hidden' }}>
           {transactions.length === 0 ? (
             <p style={{ padding: '1rem', color: '#64748b' }}>No movements logged in current session.</p>
           ) : (
