@@ -37,7 +37,7 @@ function App() {
       <header className="header">
         <div>
           <h1>⚙️ Factory Line <small style={{ fontSize: '0.4em', verticalAlign: 'middle', opacity: 0.6 }}>PART-TRACK PRO</small></h1>
-          <p style={{ color: '#64748b', margin: 0 }}>InterEx Group • Advanced Sync System</p>
+          <p style={{ color: '#64748b', margin: 0 }}>J Logistics • Advanced Sync System</p>
         </div>
         <div className="stats">
           <div className="stat-item">
@@ -128,7 +128,7 @@ function App() {
       </section>
 
       <footer style={{ marginTop: '4rem', textAlign: 'center', opacity: 0.3, fontSize: '0.8rem' }}>
-        &copy; 2026 InterEx Group Manufacturing Systems • Active Sync v3.0
+        &copy; 2026 J Logistics Manufacturing Systems • Active Sync v3.0
       </footer>
     </div>
   )

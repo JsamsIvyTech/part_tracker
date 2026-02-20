@@ -4,16 +4,16 @@
       {
         "id": 1,
         "name": "Steel Bolt (M8)",
-        "stockLevel": 50,
+        "stockLevel": 19,
         "minThreshold": 20,
-        "status": "In-Stock"
+        "status": "Low"
       },
       {
         "id": 2,
         "name": "Aluminum Plate (4x4)",
-        "stockLevel": 15,
+        "stockLevel": 9,
         "minThreshold": 15,
-        "status": "In-Stock"
+        "status": "Low"
       },
       {
         "id": 3,
@@ -25,171 +25,171 @@
       {
         "id": 4,
         "name": "Hydraulic Seal",
-        "stockLevel": 10,
+        "stockLevel": 1,
         "minThreshold": 5,
-        "status": "In-Stock"
+        "status": "Low"
       }
     ],
     "transactions": [
       {
-        "id": "8pticb",
+        "id": "ba553",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:12 PM"
+        "timestamp": "5:42:59 PM"
       },
       {
-        "id": "rczv4b",
+        "id": "etkdmd",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:11 PM"
+        "timestamp": "5:42:59 PM"
       },
       {
-        "id": "6jxqcb",
+        "id": "8mtz7a",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:11 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "o0358q",
+        "id": "kuh8z7",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:11 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "nxjmq",
+        "id": "d5rtp",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:11 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "etgmc",
+        "id": "y9eecx",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:10 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "w5nc7h",
+        "id": "p7o20i",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:10 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "pgpf7q",
+        "id": "q3j91",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:10 PM"
+        "timestamp": "5:42:58 PM"
       },
       {
-        "id": "6wjalb",
+        "id": "b3baezm",
         "partId": 4,
         "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:10 PM"
+        "timestamp": "5:42:57 PM"
       },
       {
-        "id": "cb06lqg",
-        "partId": 4,
-        "partName": "Hydraulic Seal",
-        "type": "RESTOCK",
-        "amount": 1,
-        "timestamp": "5:22:10 PM"
-      },
-      {
-        "id": "6fn3am",
+        "id": "coeu5",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:02 PM"
+        "timestamp": "5:42:50 PM"
       },
       {
-        "id": "0rc08h",
+        "id": "hut3uf",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:02 PM"
+        "timestamp": "5:42:49 PM"
       },
       {
-        "id": "hop6me",
+        "id": "8wpsy",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:02 PM"
+        "timestamp": "5:42:49 PM"
       },
       {
-        "id": "36cn2q",
+        "id": "idm3d",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:01 PM"
+        "timestamp": "5:42:49 PM"
       },
       {
-        "id": "t1w7u",
+        "id": "6txh7",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:01 PM"
+        "timestamp": "5:42:49 PM"
       },
       {
-        "id": "tl7j49",
+        "id": "gz4i34",
         "partId": 2,
         "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:01 PM"
+        "timestamp": "5:42:49 PM"
       },
       {
-        "id": "dvwqgd",
-        "partId": 2,
-        "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "id": "y1xuia",
+        "partId": 1,
+        "partName": "Steel Bolt (M8)",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:01 PM"
+        "timestamp": "5:42:46 PM"
       },
       {
-        "id": "nlr0yk",
-        "partId": 2,
-        "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "id": "u7u8bu",
+        "partId": 1,
+        "partName": "Steel Bolt (M8)",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:00 PM"
+        "timestamp": "5:42:46 PM"
       },
       {
-        "id": "qi5t4n",
-        "partId": 2,
-        "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "id": "qmt0rd",
+        "partId": 1,
+        "partName": "Steel Bolt (M8)",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:00 PM"
+        "timestamp": "5:42:46 PM"
       },
       {
-        "id": "jmscd5",
-        "partId": 2,
-        "partName": "Aluminum Plate (4x4)",
-        "type": "RESTOCK",
+        "id": "ptm0t9",
+        "partId": 1,
+        "partName": "Steel Bolt (M8)",
+        "type": "USE",
         "amount": 1,
-        "timestamp": "5:22:00 PM"
+        "timestamp": "5:42:46 PM"
+      },
+      {
+        "id": "2c1wzr",
+        "partId": 1,
+        "partName": "Steel Bolt (M8)",
+        "type": "USE",
+        "amount": 1,
+        "timestamp": "5:42:46 PM"
       }
     ]
   }
