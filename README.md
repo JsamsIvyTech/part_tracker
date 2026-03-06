@@ -47,4 +47,4 @@ To view the dashboard on your phone while running locally:
 2. Visit the Network URL provided by Vite (e.g., `http://192.168.1.XXX:5173`).
 
 ---
-*Developed for the J Logistics Manufacturing Tech Stack Assessment.*
+
